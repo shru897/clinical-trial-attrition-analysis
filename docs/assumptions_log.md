@@ -12,3 +12,4 @@
 | 01-12-2026 | Durations below 0 or above 20 years set to null before imputation | Rule C-03 |
 | 01-12-2026 | Imputed missing duration and enrollment with the median within the same phase, flagged with *_imputed columns | Rule C-04; flagged rows are excluded from the t-test |
 | 01-12-2026 | Therapeutic areas assigned by keyword dictionary; the first matching area wins (Oncology is checked first). Coverage: 90.4% of trials, 83.9% of conditions | Rule C-07, target 85% or more. I report trial-level coverage because the analysis is per trial. Healthy Volunteers/Pediatrics is a population group, not a disease area. |
+| 03-12-2026 | Used SQLite (data/trials.db); dates stored as ISO text; the parsed dates replace the raw registry strings in the trials table | Needed for julianday(); PRD Section 6.4 schema |
