@@ -7,3 +7,7 @@
 | 01-12-2026 | Pulled the first ~12,000 records through the API (pages of 1,000) | PRD needs 10,000+ trials; leaves a buffer after cleaning |
 | 01-12-2026 | Extracted all trial fields from the API's JSON instead of a separate CSV download plus a JSON detail pull | Single source keeps nct_id joins consistent; PRD's CSV step can be replaced by flattening |
 | 01-12-2026 | Kept why_stopped despite >40% nulls | Only populated for stopped trials; required for rule C-08 |
+| 01-12-2026 | Treated month-only dates (YYYY-MM) as day 1 | Rule C-02; count in notebook output |
+| 01-12-2026 | Removed trials whose phase is not Phase 2, Phase 3 or Phase 2/3 (for example Phase 1/2) | Outside project scope; counts in cleaning summary |
+| 01-12-2026 | Durations below 0 or above 20 years set to null before imputation | Rule C-03 |
+| 01-12-2026 | Imputed missing duration and enrollment with the median within the same phase, flagged with *_imputed columns | Rule C-04; flagged rows are excluded from the t-test |
