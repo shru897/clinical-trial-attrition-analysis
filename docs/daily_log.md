@@ -40,3 +40,22 @@ Done:
 Next: Week 2, create sql/schema.sql, build the SQLite database, draw the ERD, check row counts, then queries q01 to q03
 Blockers: none now. Earlier today: NameError for df after the kernel restarted (fixed by Restart then Run All)
 Pending: verify Excel Analysis ToolPak, DB Browser for SQLite and Power BI Desktop; confirm the submission deadline and method with the mentor
+## 07-12-2026 (Week 2, Tue to Thu: SQL queries)
+
+**Done**
+- Wrote and ran q04 (average days to termination by phase and therapeutic area, using CTEs) and q05 (termination reasons with percentage by phase, using a join and SUM() OVER). Checked q04 output: 45 rows, all values positive (about 800 to 2,085 days).
+- Wrote q06: RANK() of the top 10 therapeutic areas by average dropout rate, with a minimum of 20 trials per area. Oncology ranked first (0.4244, 828 trials), then Neurology (0.3093) and Immunology/Dermatology (0.2735).
+- Wrote q07: trials started per year with a running total (SUM() OVER). 19 rows (2010 to 2030). Final running total is 10,278, which matches the trial count.
+- Wrote q08: NTILE(4) dropout quartiles within each phase. 12 rows, 4 quartiles per phase, values increase from quartile 1 to 4.
+- Exported q04 to q08 results to data/exports as CSV files through the run_sql() helper in notebooks/04_run_queries.ipynb.
+
+**Problems and fixes**
+- NameError: SQL_DIR not defined after a kernel restart. The setup cell must be run first (Restart, then Run All).
+- Accidentally deleted the notebook cells. Rebuilt the setup cell and run_sql() helper. The .sql files in sql/ were not affected, because the queries are stored there.
+- FileNotFoundError for q06: the file had not been written yet. Ran the cell that writes q06 to q08 first.
+- A locked, empty notebooks/notebooks folder is still left over. Git does not track empty folders, so it is ignored for now.
+
+**Pending**
+- Commit and push q04 to q08 and the notebook.
+- ERD (docs/erd.png) and docs/evidence/w2_rowcounts.png.
+- Friday: pandas cross-check of two results (w2_crosscheck.png), screenshots w2_q04_result.png and w2_q06_result.png, comments check in every .sql file, demo.

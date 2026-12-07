@@ -14,3 +14,7 @@
 | 01-12-2026 | Therapeutic areas assigned by keyword dictionary; the first matching area wins (Oncology is checked first). Coverage: 90.4% of trials, 83.9% of conditions | Rule C-07, target 85% or more. I report trial-level coverage because the analysis is per trial. Healthy Volunteers/Pediatrics is a population group, not a disease area. |
 | 03-12-2026 | Used SQLite (data/trials.db); dates stored as ISO text; the parsed dates replace the raw registry strings in the trials table | Needed for julianday(); PRD Section 6.4 schema |
 | 07-12-2026 | Excluded the Unmapped therapeutic area from q04 (and q06 later); stopped = TERMINATED or SUSPENDED | Unmapped is not a disease area; consistent with q02 |
+- A-09 (07-12-2026): SQLite is used for the Week 2 database because it needs no server and works with Python and DB Browser for SQLite.
+- A-10 (07-12-2026): "Stopped" trials in q04 means status TERMINATED or SUSPENDED. Trials in the Unmapped therapeutic area (q04, q06) and rows with days_to_stop of 0 or less are excluded.
+- A-11 (07-12-2026): q06 only ranks therapeutic areas with at least 20 trials that have posted participant flow, because averages over few trials are unreliable. Dropout data exists only for trials with posted results.
+- A-12 (07-12-2026): q07 includes trials with planned future start dates (2027 onwards), so recent years may be incomplete or provisional.
