@@ -1,0 +1,47 @@
+phase_std,therapeutic_area,stopped_trials,avg_days_to_termination
+PHASE2,Dental/ENT,2,267.5
+PHASE2_3,Infectious Disease,14,510.6
+PHASE2,Ophthalmology,7,512.6
+PHASE2_3,Respiratory,1,579.0
+PHASE3,Women's Health,5,605.0
+PHASE2,Renal/Urology,9,616.0
+PHASE2,Gastroenterology,19,620.4
+PHASE2,Infectious Disease,72,633.0
+PHASE3,Infectious Disease,36,694.6
+PHASE3,Dental/ENT,1,705.0
+PHASE2,Immunology/Dermatology,57,722.9
+PHASE2_3,Renal/Urology,3,745.3
+PHASE2,Respiratory,20,751.0
+PHASE2_3,Musculoskeletal,3,765.3
+PHASE2_3,Cardiovascular,6,768.8
+PHASE3,Psychiatry,19,805.1
+PHASE2,Psychiatry,32,808.3
+PHASE3,Respiratory,19,818.3
+PHASE3,Immunology/Dermatology,27,825.2
+PHASE3,Hematology,4,867.5
+PHASE2,Endocrine/Metabolic,25,867.9
+PHASE3,Gastroenterology,8,873.9
+PHASE2,Healthy Volunteers/Pediatrics,4,877.3
+PHASE3,Ophthalmology,4,892.2
+PHASE2_3,Neurology,6,912.6
+PHASE2,Hematology,13,913.1
+PHASE2_3,Endocrine/Metabolic,3,920.8
+PHASE2,Pain/Anesthesia/Surgery,13,928.7
+PHASE2,Cardiovascular,32,932.7
+PHASE2_3,Immunology/Dermatology,7,962.0
+PHASE3,Pain/Anesthesia/Surgery,11,976.0
+PHASE2,Women's Health,5,982.6
+PHASE2,Neurology,34,1002.6
+PHASE3,Endocrine/Metabolic,11,1026.3
+PHASE3,Neurology,28,1026.8
+PHASE2_3,Pain/Anesthesia/Surgery,3,1126.7
+PHASE2_3,Gastroenterology,5,1167.2
+PHASE2,Oncology,318,1191.6
+PHASE2,Musculoskeletal,7,1236.4
+PHASE3,Cardiovascular,23,1242.3
+PHASE3,Oncology,77,1319.4
+PHASE2_3,Oncology,11,1335.6
+PHASE2_3,Psychiatry,4,1423.1
+PHASE3,Renal/Urology,5,1469.4
+PHASE3,Healthy Volunteers/Pediatrics,3,1586.7
+PHASE3,Musculoskeletal,5,2085.8
