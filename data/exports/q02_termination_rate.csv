@@ -1,0 +1,5 @@
+phase_std,trials,stopped_trials,termination_rate_pct,withdrawn_trials
+ALL PHASES,10278,1030,10.02,410
+PHASE2,6017,668,11.1,271
+PHASE2_3,732,73,9.97,38
+PHASE3,3529,289,8.19,101

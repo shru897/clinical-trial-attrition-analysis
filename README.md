@@ -77,3 +77,4 @@ The raw files and the database file are not in the repository. They are rebuilt 
 ## Tools and AI Use
 - Python, pandas, SQLAlchemy, SQLite, VS Code, Git and GitHub
 - Claude (Anthropic) was used as a learning and debugging assistant. I have run, checked and can explain every step of the code and every number in this project.
+- ERD: ![ERD](docs/erd.png)
