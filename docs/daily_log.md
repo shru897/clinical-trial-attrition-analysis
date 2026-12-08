@@ -56,6 +56,5 @@ Pending: verify Excel Analysis ToolPak, DB Browser for SQLite and Power BI Deskt
 - A locked, empty notebooks/notebooks folder is still left over. Git does not track empty folders, so it is ignored for now.
 
 **Pending**
-- Commit and push q04 to q08 and the notebook.
-- ERD (docs/erd.png) and docs/evidence/w2_rowcounts.png.
+
 - Friday: pandas cross-check of two results (w2_crosscheck.png), screenshots w2_q04_result.png and w2_q06_result.png, comments check in every .sql file, demo.
