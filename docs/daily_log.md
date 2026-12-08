@@ -58,3 +58,14 @@ Pending: verify Excel Analysis ToolPak, DB Browser for SQLite and Power BI Deskt
 **Pending**
 
 - Friday: pandas cross-check of two results (w2_crosscheck.png), screenshots w2_q04_result.png and w2_q06_result.png, comments check in every .sql file, demo.
+## 08-12-2026 (Week 2, Fri: cross-check and exports)
+
+**Done**
+- Cross-checked two SQL results in pandas using the raw database tables: q06 (top 10 areas by dropout, minimum 20 trials) and q07 (trials started per year and running total). Both matched the SQL output exactly; q07 final running total is 10,278.
+- Saved evidence as docs/evidence/w2_crosscheck.png.
+- Moved ERD to docs/erd.png and added README links for the ERD and row counts.
+- Checked that every .sql file has a comment header.
+
+**Pending**
+- Week 2 demo.
+- Week 3: Excel statistics.
