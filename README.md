@@ -78,3 +78,4 @@ The raw files and the database file are not in the repository. They are rebuilt 
 - Python, pandas, SQLAlchemy, SQLite, VS Code, Git and GitHub
 - Claude (Anthropic) was used as a learning and debugging assistant. I have run, checked and can explain every step of the code and every number in this project.
 - ERD: ![ERD](docs/erd.png)
+98 trials excluded from Duration (imputed or missing trial duration)
