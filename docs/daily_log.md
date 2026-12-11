@@ -69,4 +69,5 @@ Pending: verify Excel Analysis ToolPak, DB Browser for SQLite and Power BI Deskt
 **Pending**
 - Week 2 demo.
 - Week 3: Excel statistics.
-Descriptive statistics and t-test exclude trials with imputed duration (duration_imputed = 1) 
+## 09-12-2026
+Descriptive statistics and t-test exclude trials with imputed duration (duration_imputed = 1) (Duration 10,180, Dropout 2,801) and an assumptions row
