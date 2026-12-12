@@ -71,3 +71,31 @@ Pending: verify Excel Analysis ToolPak, DB Browser for SQLite and Power BI Deskt
 - Week 3: Excel statistics.
 ## 09-12-2026
 Descriptive statistics and t-test exclude trials with imputed duration (duration_imputed = 1) (Duration 10,180, Dropout 2,801) and an assumptions row
+## 12-12-2026 (Week 3, descriptive statistics in Excel)
+
+**Done**
+- Enabled the Analysis ToolPak in Excel (File > Options > Add-ins).
+- Ran Descriptive Statistics on trial_duration_days in excel/statistical_analysis.xlsx (Descriptives sheet). Imputed durations are excluded (n = 10,180; 98 trials excluded).
+- Overall results: mean 1,198 days, median 957, SD 951, skewness 1.70, kurtosis 4.10, min 0, max 7,031.
+- Built a by-phase summary table with dynamic arrays (SORT, UNIQUE) and FILTER formulas:
+  - PHASE2: n 5,978, mean 1,209, median 995.5, skewness 1.69
+  - PHASE2_3: n 717, mean 1,077, median 851, skewness 1.72
+  - PHASE3: n 3,485, mean 1,204, median 931, skewness 1.70
+- Checked that phase counts add up to 10,180.
+- Saved evidence as docs/evidence/w3_descriptives.png.
+
+**Findings**
+- Mean is well above median in every phase and skewness is about 1.7, so trial durations are right-skewed (a few very long trials).
+- PHASE2_3 trials are the shortest (median 851 days) but this group is small.
+- Minimum duration is 0 days, which may be a data quirk and is worth a note in the findings memo.
+
+**Problems and fixes**
+- Data Analysis button was missing: Analysis ToolPak was inactive and had to be enabled in Excel Add-ins.
+- Descriptive Statistics dialog asked for at least one statistical option: the "Summary statistics" box was not ticked.
+- Excel lock file (~$statistical_analysis.xlsx) was committed by mistake; removed it from Git and added ~$* to .gitignore.
+- VS Code shows an .xlsx file as garbled text; open it in Excel instead.
+
+**Pending**
+- Normality sheet: histogram with titled axes and interpretation (mean vs median, skewness, kurtosis); optional log(duration) version.
+- Thursday task: F-test and Welch two-sample t-test on dropout rate, PHASE2 vs PHASE3.
+- Friday task: docs/findings_memo.md (max 2 pages) and Week 3 demo.
