@@ -99,5 +99,32 @@ Descriptive statistics and t-test exclude trials with imputed duration (duration
 - Normality sheet: histogram with titled axes and interpretation (mean vs median, skewness, kurtosis); optional log(duration) version.
 - Thursday task: F-test and Welch two-sample t-test on dropout rate, PHASE2 vs PHASE3.
 - Friday task: docs/findings_memo.md (max 2 pages) and Week 3 demo.
-16-12-2026 log entry (README completed, Normality histogram and interpretation, conclusion: durations are right-skewed and not normal).
-17-12-2026 daily log entry, F-test, equal-variance t-test and Welch test results and the decision (fail to reject H0)
+## 16-12-2026 (Week 3, Wed: normality check and t-test setup)
+
+**Done**
+- Completed the README sheet in excel/statistical_analysis.xlsx (sheet descriptions and notes on the 98 excluded trials).
+- Built the Normality sheet: histogram of trial duration (500-day bins) with titled axes and a written interpretation. Mean 1,198 vs median 957, skewness 1.70, kurtosis 4.10: right-skewed, not normal. Evidence: docs/evidence/w3_normality.png.
+- Created the T-Test sheet with hypotheses (H0: equal mean dropout, PHASE2 vs PHASE3; alpha 0.05) and the two dropout columns (PHASE2 n = 1,686; PHASE3 n = 1,115) using FILTER, then pasted as values for the ToolPak.
+
+**Problems and fixes**
+- Histogram dialog: "Bin range cannot be empty" because the bin range pointed at an empty column. Corrected the range.
+- Chart plotted the Bin column as a data series and showed wrong axis labels. Cleared the top-left header cell and rebuilt the chart so the bins became category labels.
+
+## 17-12-2026 (Week 3, Thu: F-test, t-tests and findings memo)
+
+**Done**
+- F-test (two-sample for variances): F = 1.077, one-tail p = 0.089 (two-tailed 0.179). Variances are not significantly different.
+- Two-sample t-test assuming equal variances: t = -0.680, df = 2,799, two-tailed p = 0.497.
+- Welch t-test (unequal variances) as a check: t = -0.685, df = 2,445, two-tailed p = 0.494.
+- Decision: fail to reject H0 at alpha = 0.05. Mean dropout PHASE2 = 27.0%, PHASE3 = 27.9%; no significant difference between phases.
+- Wrote the decision summary and limitation on the T-Test sheet. Evidence: docs/evidence/w3_ftest_ttest.png and docs/evidence/w3_welch.png.
+- Drafted docs/findings_memo.md (question, method, results, business meaning, limitations).
+
+**Problems and fixes**
+- Welch test error "Input range contains non-numeric data": the Labels box was not ticked while the ranges included the header row. Ticked Labels and reran.
+- Hypotheses text was cut off by the decision text. Moved the decision block two columns to the right.
+
+**Pending**
+- Week 3 demo (explain the p-value in one sentence and one limitation of the test).
+- Update README (Week 3 results and evidence links).
+- Week 4: check Power BI Desktop is installed; build the dashboard.

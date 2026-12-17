@@ -16,3 +16,4 @@
 | 07-12-2026 | Excluded the Unmapped therapeutic area from q04 (and q06 later); stopped = TERMINATED or SUSPENDED | Unmapped is not a disease area; consistent with q02 |
 | 07-12-2026 | q06 ranks only therapeutic areas with at least 20 trials that have posted participant flow | Averages over a few trials are unreliable; dropout data exists only for trials with posted results |
 | 07-12-2026 | q07 includes trials with planned future start dates (2027 onwards) | Registry holds planned starts; recent years may be incomplete or provisional |
+| 17-12-2026 | Used the equal-variance t-test as primary and Welch as a check, after the F-test showed variances were not significantly different | PRD rule: use Welch unless variances are clearly equal; both give the same decision |
