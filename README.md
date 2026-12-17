@@ -75,7 +75,19 @@ The raw files and the database file are not in the repository. They are rebuilt 
 - Data dictionary: docs/data_dictionary.md
 
 ## Tools and AI Use
+
+## Tool Path
+
+- **Database (Week 2):** SQLite (`data/trials.db`), chosen because it needs no server setup and lets me spend more time on the SQL logic.
+- **BI tool (Week 4):** Power BI Desktop, loading the CSV exports in `data/exports/` (the recommended connection for the SQLite + Power BI path).
+- Both choices were made on Day 1 and kept for the whole sprint. No second version was built.
+
+
 - Python, pandas, SQLAlchemy, SQLite, VS Code, Git and GitHub
 - Claude (Anthropic) was used as a learning and debugging assistant. I have run, checked and can explain every step of the code and every number in this project.
 - ERD: ![ERD](docs/erd.png)
 98 trials excluded from Duration (imputed or missing trial duration)
+### Statistical validation (Week 3)
+- Trial duration is right-skewed (mean 1,198 days vs median 957; skewness 1.70), so medians are the better summary.
+- Mean dropout does not differ significantly between Phase 2 (27.0%) and Phase 3 (27.9%): Welch t-test p = 0.494 (F-test p = 0.179).
+- Details: `excel/statistical_analysis.xlsx` and `docs/findings_memo.md`.
