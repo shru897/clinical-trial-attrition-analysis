@@ -100,3 +100,4 @@ Descriptive statistics and t-test exclude trials with imputed duration (duration
 - Thursday task: F-test and Welch two-sample t-test on dropout rate, PHASE2 vs PHASE3.
 - Friday task: docs/findings_memo.md (max 2 pages) and Week 3 demo.
 16-12-2026 log entry (README completed, Normality histogram and interpretation, conclusion: durations are right-skewed and not normal).
+17-12-2026 daily log entry, F-test, equal-variance t-test and Welch test results and the decision (fail to reject H0)
