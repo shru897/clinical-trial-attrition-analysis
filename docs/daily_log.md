@@ -128,3 +128,28 @@ Descriptive statistics and t-test exclude trials with imputed duration (duration
 - Week 3 demo (explain the p-value in one sentence and one limitation of the test).
 - Update README (Week 3 results and evidence links).
 - Week 4: check Power BI Desktop is installed; build the dashboard.
+
+## 17-12-2026 to 18-12-2026 (Week 4, Mon: data model and KPIs)
+
+**Done**
+- Chose the tool path: SQLite + Power BI Desktop, loading CSV exports from data/exports/ (recorded in the README under "Tool Path").
+- Exported all five database tables to CSV: tbl_trials (10,278 rows), tbl_trial_conditions (17,562), tbl_sites (200,496), tbl_participant_flow (2,920), tbl_termination_reasons (1,340).
+- Installed Power BI Desktop, loaded the six CSVs (the five tables plus the q06 result), and saved dashboard/clinical_trials_dashboard.pbix.
+- Built the data model: tbl_trials joined to tbl_trial_conditions, tbl_sites, tbl_participant_flow and tbl_termination_reasons on nct_id. The trials-conditions relationship filters in both directions so the therapeutic-area slicer works. q06 is kept as a standalone table.
+- Created three DAX measures and reconciled them with SQL:
+  - Total Active Trials = 2,140 (matches SQL)
+  - Avg Enrollment Duration = 871.59 days (matches SQL)
+  - Overall Termination Rate = 23.65% (matches SQL)
+- Evidence: docs/evidence/w4_data_model.png and docs/evidence/w4_kpi_reconcile.png.
+
+**Problems and fixes**
+- Power BI treated the first row of tbl_trial_conditions as data, producing Column1, Column2 and Column3. Fixed with "Use First Row as Headers" in Power Query.
+- I then applied the same step to tables that already had headers (tbl_sites, tbl_participant_flow, q06), which turned data into column names. Removed the extra "Promoted Headers" step on those tables.
+- Wrong relationships created automatically on Column1; deleted them and recreated the correct ones on nct_id.
+- A second measure with the same name was rejected ("name already used"); renamed the stray measure to Overall Termination Rate.
+- Cards showed "2K" and 0.24 instead of 2,140 and 23.65%. Set Display units to None and formatted the measure as a percentage.
+
+**Pending**
+- Page 1 Executive Overview: trials by phase and status, trial starts by year, four slicers.
+- Page 2 Attrition and Termination; Page 3 Global Sites.
+- Screenshots (at least 3) in dashboard/screenshots/, final README,
